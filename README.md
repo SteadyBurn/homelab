@@ -12,7 +12,7 @@ I'm Daniel Green. I work in IT, and this is where I write up what I build at hom
 
 ## Write-ups
 
-- [Hardening a MikroTik CRS326 switch](CRS326_Hardening.md): locking down management access, and recovering after one missing character deleted every IPv4 address
+- [Hardening a MikroTik CRS326 switch](crs326-hardening.md): locking down management access, and recovering after one missing character deleted every IPv4 address
 
 Coming soon: building VMs with Terraform, and moving a hand-built server into Ansible.
 
