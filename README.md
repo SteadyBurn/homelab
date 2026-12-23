@@ -14,8 +14,7 @@ I'm Daniel Green. I work in IT, and this is where I write up what I build at hom
 
 - [Hardening a MikroTik CRS326 switch](crs326-hardening.md): locking down management access, and recovering after one missing character deleted every IPv4 address
 - [A clean Terraform plan that built a broken VM](terraform-vm-module.md): moving VMs into a module without rebuilding them, and the cloud-init bug that locked me out
-
-Coming soon: moving a hand-built server into Ansible.
+- [The missing disk my Ansible playbook wouldn't have caught](ansible-docker-host.md): moving a hand-built server into Ansible, and the mount option that hid a missing backup disk
 
 ## What I'm building next
 
